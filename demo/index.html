@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<p id="bn" style="margin:0;padding:12px 18px;background:#0f569c;color:#fff;font:16px/1.4 Arial,sans-serif">Demo with invented sessions, not a medical device. Team project; my part is this dashboard and the PDF export. <a style="color:#fff" href="../index.html">Back to Anwar Hosen’s portfolio</a></p>
+<p id="bn" style="margin:0;padding:12px 18px;background:#0f569c;color:#fff;font:16px/1.4 Arial,sans-serif">Demo with invented sessions, not a medical device. Team project; my part is this dashboard and the PDF export. <a style="color:#fff" href="../index.html">Back to <span translate="no">Anwar Hosen</span>’s portfolio</a></p>
 <div class="dashboard">
     <header>
         <div class="lang-switch" role="group" aria-label="Language / Sprache">
@@ -123,7 +123,7 @@
 <script src="script.js" defer></script>
 <script>
 /* the note at the top and the way back follow the chosen language */
-{const n=document.getElementById('bn'),en=n.innerHTML,set=()=>{const de=document.documentElement.lang==='de';for(const o of document.querySelectorAll('#report-select option[value^=Demo_]')){const k=o.value.includes('_A_')?'A':'B';o.textContent=de?`Demo-Sitzung ${k} (erfunden)`:`Demo session ${k} (invented)`}n.innerHTML=document.documentElement.lang==='de'?'Demo mit erfundenen Sitzungen, kein Medizinprodukt. Teamprojekt, mein Teil sind dieses Dashboard und der PDF-Export. <a style="color:#fff" href="../de.html#try-vr">Zurück zum Portfolio von Anwar Hosen</a>':en.replace('../index.html','../index.html#try-vr')};
+{const n=document.getElementById('bn'),en=n.innerHTML,set=()=>{const de=document.documentElement.lang==='de';for(const o of document.querySelectorAll('#report-select option[value^=Demo_]')){const k=o.value.includes('_A_')?'A':'B';o.textContent=de?`Demo-Sitzung ${k} (erfunden)`:`Demo session ${k} (invented)`}n.innerHTML=document.documentElement.lang==='de'?'Demo mit erfundenen Sitzungen, kein Medizinprodukt. Teamprojekt, mein Teil sind dieses Dashboard und der PDF-Export. <a style="color:#fff" href="../de.html#try-vr">Zurück zum Portfolio von <span translate="no">Anwar Hosen</span></a>':en.replace('../index.html','../index.html#try-vr')};
 new MutationObserver(set).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});set()}
 </script>
 </body>
