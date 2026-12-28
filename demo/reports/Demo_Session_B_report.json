@@ -1,0 +1,486 @@
+{
+    "session_info": {
+        "Modul": "Station",
+        "Patient": "Gesund (Stufe 1)",
+        "Datum": "01.12.2026",
+        "Start": "09:00:00",
+        "Ende": "09:08:00",
+        "Dauer": "8:00",
+        "Entscheidung": "Auf Station belassen",
+        "NPC Team": "-"
+    },
+    "overall_score": 49,
+    "verdict": "Not passed",
+    "coverage": {
+        "total_actions": 10,
+        "evaluated_actions": 10,
+        "unknown_actions": 0,
+        "unknown_action_list": [],
+        "coverage_percent": 100.0
+    },
+    "abcde_breakdown": {
+        "A_Airway": {
+            "status": "Missed",
+            "points_deducted": 10
+        },
+        "B_Breathing": {
+            "status": "Passed",
+            "points_deducted": 5
+        },
+        "C_Circulation": {
+            "status": "Missed",
+            "points_deducted": 10
+        },
+        "D_Disability": {
+            "status": "Passed",
+            "points_deducted": 0
+        },
+        "E_Exposure": {
+            "status": "Missed",
+            "points_deducted": 3
+        }
+    },
+    "further_diagnostics": {
+        "BGA": {
+            "status": "Not Required",
+            "points_deducted": 0
+        },
+        "FAST": {
+            "status": "Not Required",
+            "points_deducted": 0
+        }
+    },
+    "score_breakdown": {
+        "completeness": {
+            "points_deducted": 20
+        },
+        "order": {
+            "points_deducted": 0
+        },
+        "timing": {
+            "points_deducted": 8
+        },
+        "critical_errors": {
+            "points_deducted": 0
+        }
+    },
+    "abcde_detail": {
+        "A_Airway": {
+            "actions": [
+                {
+                    "action": "Airway check (open/look/listen/feel)",
+                    "result": "Missed",
+                    "points_deducted": 10,
+                    "note": "No explicit airway check detected. ERC 2025 requires opening airway, look/listen/feel.",
+                    "action_de": "Atemwegskontrolle (freimachen / sehen / hören / fühlen)",
+                    "note_de": "Keine ausdrückliche Atemwegskontrolle erkannt. ERC 2025 fordert: Atemweg freimachen, sehen, hören, fühlen."
+                }
+            ]
+        },
+        "B_Breathing": {
+            "actions": [
+                {
+                    "action": "Breathing assessment",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "0:20",
+                    "action_de": "Beurteilung der Atmung"
+                },
+                {
+                    "action": "Lung auscultation",
+                    "result": "Missed",
+                    "points_deducted": 5,
+                    "note": "Auscultation of the lungs is required as a separate B sub-check (per doctor review).",
+                    "action_de": "Auskultation der Lunge",
+                    "note_de": "Die Auskultation der Lunge ist ein eigener Prüfschritt unter B (laut ärztlicher Durchsicht)."
+                },
+                {
+                    "action": "Monitoring: pulse oximetry",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "1:12",
+                    "action_de": "Monitoring: Pulsoxymetrie"
+                }
+            ]
+        },
+        "C_Circulation": {
+            "actions": [
+                {
+                    "action": "Pulse check",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "0:40",
+                    "action_de": "Pulskontrolle"
+                },
+                {
+                    "action": "Capillary refill (ReCap)",
+                    "result": "Missed",
+                    "points_deducted": 5,
+                    "note": "Capillary refill time assesses peripheral perfusion.",
+                    "action_de": "Rekapillarisierungszeit (ReCap)",
+                    "note_de": "Die Rekapillarisierungszeit beurteilt die periphere Durchblutung."
+                },
+                {
+                    "action": "Monitoring: blood pressure cuff",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "1:24",
+                    "action_de": "Monitoring: Blutdruckmanschette"
+                },
+                {
+                    "action": "Monitoring: 3-lead ECG",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "1:00",
+                    "action_de": "Monitoring: 3-Kanal-EKG"
+                },
+                {
+                    "action": "Venous access (PVK)",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "1:50",
+                    "action_de": "Venöser Zugang (PVK)"
+                },
+                {
+                    "action": "Infusion",
+                    "result": "Late",
+                    "points_deducted": 5,
+                    "time": "6:35",
+                    "note": "Target: < 360s.",
+                    "action_de": "Infusion",
+                    "note_de": "Ziel: < 360 s."
+                }
+            ]
+        },
+        "D_Disability": {
+            "actions": [
+                {
+                    "action": "GCS / Neurological assessment",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "2:40",
+                    "action_de": "GCS / Neurologische Untersuchung"
+                },
+                {
+                    "action": "Blood sugar measurement",
+                    "result": "Not Required",
+                    "points_deducted": 0,
+                    "note": "GCS was 15 and no neurological pathology was found — not mandatory.",
+                    "action_de": "Blutzuckermessung",
+                    "note_de": "GCS 15 und keine neurologische Auffälligkeit – nicht verpflichtend."
+                }
+            ]
+        },
+        "E_Exposure": {
+            "actions": [
+                {
+                    "action": "Undress patient for examination",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "3:05",
+                    "action_de": "Patient zur Untersuchung entkleiden"
+                },
+                {
+                    "action": "Monitoring: temperature",
+                    "result": "Late",
+                    "points_deducted": 3,
+                    "time": "7:30",
+                    "note": "Target: < 300s.",
+                    "action_de": "Monitoring: Temperatur",
+                    "note_de": "Ziel: < 300 s."
+                }
+            ]
+        }
+    },
+    "feedback": [
+        "[Call for help] Physician / medical staff was never contacted!",
+        "[A] Airway was not explicitly checked!",
+        "[B] Auscultation of the lungs was not performed!",
+        "[C] Capillary refill / recap time was never assessed!",
+        "[E] temperature applied late at 450s (target < 300s).",
+        "[C] Infusion started late at 395s (target < 360s)."
+    ],
+    "critical_errors": [],
+    "not_necessary": [],
+    "cancelled_actions": [],
+    "scenario": "healthy",
+    "arrest": {
+        "detected": false
+    },
+    "call_for_help": {
+        "status": "Missed",
+        "points_deducted": 0,
+        "actions": [
+            {
+                "action": "Physician contact",
+                "result": "Missed",
+                "points_deducted": 0,
+                "note": "Medical staff must be contacted within 2 minutes.",
+                "action_de": "Arzt verständigt",
+                "note_de": "Ärztliches Personal muss innerhalb von 2 Minuten verständigt werden."
+            }
+        ]
+    },
+    "order_checks": [
+        {
+            "rule": "MEDICATION_AFTER_MONITORING",
+            "status": "n/a",
+            "first": null,
+            "second": null
+        },
+        {
+            "rule": "MEDICATION_AFTER_ASSESSMENT",
+            "status": "n/a",
+            "first": null,
+            "second": null
+        },
+        {
+            "rule": "PREPARED_INFUSION_GIVEN",
+            "status": "n/a",
+            "first": null,
+            "second": null
+        },
+        {
+            "rule": "PALPATION_BEFORE_FAST",
+            "status": "n/a",
+            "first": null,
+            "second": null
+        },
+        {
+            "rule": "BREATHING_BEFORE_PULSE",
+            "status": "kept",
+            "first": "0:20",
+            "second": null
+        },
+        {
+            "rule": "ABCDE_SEQUENCE",
+            "status": "kept",
+            "first": null,
+            "second": null,
+            "sequence": "B 0:20, C 0:40, D 2:40"
+        }
+    ],
+    "pending_doctor_points": [],
+    "safety_cap": {
+        "applied": true,
+        "score_before_cap": 72,
+        "reasons": [
+            "Airway check (A) never performed"
+        ],
+        "reasons_de": [
+            "Atemwegskontrolle (A) nie durchgeführt"
+        ]
+    },
+    "feedback_de": [
+        "[Hilfe rufen] Es wurde nie ein Arzt bzw. ärztliches Personal verständigt!",
+        "[A] Der Atemweg wurde nicht ausdrücklich kontrolliert!",
+        "[B] Die Lunge wurde nicht auskultiert!",
+        "[C] Die Rekapillarisierungszeit wurde nie geprüft!",
+        "[E] Temperatur verspätet angelegt bei 450 s (Ziel < 300 s).",
+        "[C] Infusion verspätet gestartet bei 395 s (Ziel < 360 s)."
+    ],
+    "not_necessary_de": [],
+    "case_summary": "Simulated emergency on the normal ward: healthy patient scenario (level 1). At the start: GCS 15, heart rate 76/min, blood pressure 121/78 mmHg, SpO2 98%, respiratory rate 14/min. Findings: pulse clearly palpable, temperature 37.0°C. Treatment: balanced electrolyte solution 500ml IV (6:35). Decision at the end: keep on the ward.",
+    "case_summary_de": "Simulierter Notfall auf der Normalstation: Szenario gesunder Patient (Stufe 1). Zu Beginn: GCS 15, Herzfrequenz 76/min, Blutdruck 121/78 mmHg, SpO2 98 %, Atemfrequenz 14/min. Befunde: Puls deutlich tastbar, Temperatur 37,0°C. Behandlung: Vollelektrolytlösung 500ml i.v. (6:35). Entscheidung am Ende: auf Station belassen.",
+    "timeline": {
+        "duration_s": 480,
+        "limits_s": [
+            120,
+            300,
+            360
+        ],
+        "moments": [
+            {
+                "t": 20,
+                "time": "0:20",
+                "code": "CHECK_BREATHING",
+                "row": "B",
+                "kind": "check",
+                "label": "Breathing checked",
+                "label_de": "Atmung geprüft",
+                "short": "Breathing",
+                "short_de": "Atmung",
+                "details": "",
+                "details_de": "",
+                "who": "trainee",
+                "comments": [],
+                "action": "Breathing assessment",
+                "verdict": "ok"
+            },
+            {
+                "t": 40,
+                "time": "0:40",
+                "code": "CHECK_PULSE",
+                "row": "C",
+                "kind": "check",
+                "label": "Pulse checked",
+                "label_de": "Puls getastet",
+                "short": "Pulse",
+                "short_de": "Puls",
+                "details": "Radialis: pulse clearly palpable",
+                "details_de": "Radialis: Puls deutlich tastbar",
+                "who": "trainee",
+                "comments": [],
+                "action": "Pulse check",
+                "verdict": "ok"
+            },
+            {
+                "t": 60,
+                "time": "1:00",
+                "code": "ECG_3LEAD_APPLY",
+                "row": "C",
+                "kind": "check",
+                "label": "Monitoring",
+                "label_de": "Monitoring",
+                "short": "Monitor",
+                "short_de": "Monitor",
+                "details": "3-lead ECG 1:00, blood pressure 1:24",
+                "details_de": "3-Kanal-EKG 1:00, Blutdruck 1:24",
+                "who": "trainee",
+                "comments": [],
+                "verdict": "ok",
+                "limit_s": 300,
+                "done": 2,
+                "total": 2,
+                "missing": [],
+                "missing_de": [],
+                "late": [],
+                "late_de": []
+            },
+            {
+                "t": 72,
+                "time": "1:12",
+                "code": "PULSE_OX_APPLY",
+                "row": "B",
+                "kind": "check",
+                "label": "Pulse oximeter applied",
+                "label_de": "Pulsoxymeter angelegt",
+                "short": "SpO2",
+                "short_de": "SpO2",
+                "details": "Anlage Rechts",
+                "details_de": "Anlage Rechts",
+                "who": "trainee",
+                "comments": [],
+                "action": "Monitoring: pulse oximetry",
+                "verdict": "ok",
+                "limit_s": 300
+            },
+            {
+                "t": 110,
+                "time": "1:50",
+                "code": "IV_ACCESS",
+                "row": "C",
+                "kind": "check",
+                "label": "IV access",
+                "label_de": "Venöser Zugang",
+                "short": "IV",
+                "short_de": "PVK",
+                "details": "Anlage rechts",
+                "details_de": "Anlage rechts",
+                "who": "trainee",
+                "comments": [],
+                "action": "Venous access (PVK)",
+                "verdict": "ok",
+                "limit_s": 300
+            },
+            {
+                "t": 160,
+                "time": "2:40",
+                "code": "GCS_CHECK",
+                "row": "D",
+                "kind": "check",
+                "label": "GCS assessed",
+                "label_de": "GCS erhoben",
+                "short": "GCS 15",
+                "short_de": "GCS 15",
+                "details": "GCS 15",
+                "details_de": "GCS 15",
+                "who": "trainee",
+                "comments": [],
+                "action": "GCS / Neurological assessment",
+                "verdict": "ok",
+                "limit_s": 300
+            },
+            {
+                "t": 185,
+                "time": "3:05",
+                "code": "UNDRESS_PATIENT",
+                "row": "E",
+                "kind": "check",
+                "label": "Patient undressed",
+                "label_de": "Patient entkleidet",
+                "short": "Undress",
+                "short_de": "Entkl.",
+                "details": "",
+                "details_de": "",
+                "who": "trainee",
+                "comments": [],
+                "action": "Undress patient for examination",
+                "verdict": "ok"
+            },
+            {
+                "t": 395,
+                "time": "6:35",
+                "code": "INFUSION",
+                "row": "tx",
+                "kind": "tx",
+                "label": "Infusion given",
+                "label_de": "Infusion gegeben",
+                "short": "VEL",
+                "short_de": "VEL",
+                "details": "Vollelektrolytlösung, 500ml",
+                "details_de": "Vollelektrolytlösung, 500ml",
+                "who": "trainee",
+                "comments": [],
+                "action": "Infusion",
+                "verdict": "late",
+                "limit_s": 360,
+                "note": "Target: < 360s.",
+                "note_de": "Ziel: < 360 s."
+            },
+            {
+                "t": 450,
+                "time": "7:30",
+                "code": "TEMPERATURE",
+                "row": "E",
+                "kind": "check",
+                "label": "Temperature measured",
+                "label_de": "Temperatur gemessen",
+                "short": "Temp.",
+                "short_de": "Temp.",
+                "details": "37,0°C",
+                "details_de": "37,0°C",
+                "who": "trainee",
+                "comments": [],
+                "action": "Monitoring: temperature",
+                "verdict": "late",
+                "limit_s": 300,
+                "note": "Target: < 300s.",
+                "note_de": "Ziel: < 300 s."
+            }
+        ],
+        "missed": [
+            {
+                "row": "help",
+                "label": "Physician contact",
+                "label_de": "Arzt verständigt"
+            },
+            {
+                "row": "A",
+                "label": "Airway check (open/look/listen/feel)",
+                "label_de": "Atemwegskontrolle (freimachen / sehen / hören / fühlen)"
+            },
+            {
+                "row": "B",
+                "label": "Lung auscultation",
+                "label_de": "Auskultation der Lunge"
+            },
+            {
+                "row": "C",
+                "label": "Capillary refill (ReCap)",
+                "label_de": "Rekapillarisierungszeit (ReCap)"
+            }
+        ],
+        "blood_sugar": []
+    }
+}

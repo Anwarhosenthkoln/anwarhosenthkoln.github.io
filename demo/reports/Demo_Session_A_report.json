@@ -1,0 +1,533 @@
+{
+    "session_info": {
+        "Modul": "Station",
+        "Patient": "Hypoglykämie (Stufe 1)",
+        "Datum": "01.12.2026",
+        "Start": "09:00:00",
+        "Ende": "09:07:40",
+        "Dauer": "7:40",
+        "Entscheidung": "Auf Station belassen",
+        "NPC Team": "-"
+    },
+    "overall_score": 92,
+    "verdict": "Pass",
+    "coverage": {
+        "total_actions": 18,
+        "evaluated_actions": 18,
+        "unknown_actions": 0,
+        "unknown_action_list": [],
+        "coverage_percent": 100.0
+    },
+    "abcde_breakdown": {
+        "A_Airway": {
+            "status": "Passed",
+            "points_deducted": 0
+        },
+        "B_Breathing": {
+            "status": "Passed",
+            "points_deducted": 5
+        },
+        "C_Circulation": {
+            "status": "Passed",
+            "points_deducted": 0
+        },
+        "D_Disability": {
+            "status": "Passed",
+            "points_deducted": 0
+        },
+        "E_Exposure": {
+            "status": "Missed",
+            "points_deducted": 3
+        }
+    },
+    "further_diagnostics": {
+        "BGA": {
+            "status": "Not Required",
+            "points_deducted": 0
+        },
+        "FAST": {
+            "status": "Not Required",
+            "points_deducted": 0
+        }
+    },
+    "score_breakdown": {
+        "completeness": {
+            "points_deducted": 5
+        },
+        "order": {
+            "points_deducted": 0
+        },
+        "timing": {
+            "points_deducted": 3
+        },
+        "critical_errors": {
+            "points_deducted": 0
+        }
+    },
+    "abcde_detail": {
+        "A_Airway": {
+            "actions": [
+                {
+                    "action": "Airway check (open/look/listen/feel)",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "0:15",
+                    "action_de": "Atemwegskontrolle (freimachen / sehen / hören / fühlen)"
+                }
+            ]
+        },
+        "B_Breathing": {
+            "actions": [
+                {
+                    "action": "Breathing assessment",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "0:28",
+                    "action_de": "Beurteilung der Atmung"
+                },
+                {
+                    "action": "Lung auscultation",
+                    "result": "Missed",
+                    "points_deducted": 5,
+                    "note": "Auscultation of the lungs is required as a separate B sub-check (per doctor review).",
+                    "action_de": "Auskultation der Lunge",
+                    "note_de": "Die Auskultation der Lunge ist ein eigener Prüfschritt unter B (laut ärztlicher Durchsicht)."
+                },
+                {
+                    "action": "Monitoring: pulse oximetry",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "1:25",
+                    "action_de": "Monitoring: Pulsoxymetrie"
+                }
+            ]
+        },
+        "C_Circulation": {
+            "actions": [
+                {
+                    "action": "Pulse check",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "0:55",
+                    "action_de": "Pulskontrolle"
+                },
+                {
+                    "action": "Capillary refill (ReCap)",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "1:10",
+                    "action_de": "Rekapillarisierungszeit (ReCap)"
+                },
+                {
+                    "action": "Monitoring: blood pressure cuff",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "1:35",
+                    "action_de": "Monitoring: Blutdruckmanschette"
+                },
+                {
+                    "action": "Monitoring: 3-lead ECG",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "1:46",
+                    "action_de": "Monitoring: 3-Kanal-EKG"
+                },
+                {
+                    "action": "Venous access (PVK)",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "2:20",
+                    "action_de": "Venöser Zugang (PVK)"
+                },
+                {
+                    "action": "Infusion",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "3:20",
+                    "action_de": "Infusion"
+                }
+            ]
+        },
+        "D_Disability": {
+            "actions": [
+                {
+                    "action": "GCS / Neurological assessment",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "2:05",
+                    "action_de": "GCS / Neurologische Untersuchung"
+                },
+                {
+                    "action": "Blood sugar measurement",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "2:55",
+                    "note": "Required because of reduced consciousness (GCS < 15).",
+                    "action_de": "Blutzuckermessung",
+                    "note_de": "Erforderlich wegen einer Bewusstseinsminderung (GCS < 15)."
+                }
+            ]
+        },
+        "E_Exposure": {
+            "actions": [
+                {
+                    "action": "Undress patient for examination",
+                    "result": "Completed",
+                    "points_deducted": 0,
+                    "time": "4:12",
+                    "action_de": "Patient zur Untersuchung entkleiden"
+                },
+                {
+                    "action": "Monitoring: temperature",
+                    "result": "Late",
+                    "points_deducted": 3,
+                    "time": "5:30",
+                    "note": "Target: < 300s.",
+                    "action_de": "Monitoring: Temperatur",
+                    "note_de": "Ziel: < 300 s."
+                }
+            ]
+        }
+    },
+    "feedback": [
+        "[B] Auscultation of the lungs was not performed!",
+        "[E] temperature applied late at 330s (target < 300s)."
+    ],
+    "critical_errors": [],
+    "not_necessary": [],
+    "cancelled_actions": [],
+    "scenario": "hypoglycaemia",
+    "arrest": {
+        "detected": false
+    },
+    "call_for_help": {
+        "status": "Passed",
+        "points_deducted": 0,
+        "actions": [
+            {
+                "action": "Physician contact",
+                "result": "Completed",
+                "points_deducted": 0,
+                "time": "0:48",
+                "action_de": "Arzt verständigt"
+            }
+        ]
+    },
+    "order_checks": [
+        {
+            "rule": "MEDICATION_AFTER_MONITORING",
+            "status": "n/a",
+            "first": null,
+            "second": null
+        },
+        {
+            "rule": "MEDICATION_AFTER_ASSESSMENT",
+            "status": "n/a",
+            "first": null,
+            "second": null
+        },
+        {
+            "rule": "PREPARED_INFUSION_GIVEN",
+            "status": "n/a",
+            "first": null,
+            "second": null
+        },
+        {
+            "rule": "PALPATION_BEFORE_FAST",
+            "status": "n/a",
+            "first": null,
+            "second": null
+        },
+        {
+            "rule": "BREATHING_BEFORE_PULSE",
+            "status": "kept",
+            "first": "0:28",
+            "second": null
+        },
+        {
+            "rule": "ABCDE_SEQUENCE",
+            "status": "kept",
+            "first": null,
+            "second": null,
+            "sequence": "A 0:15, B 0:28, C 0:55, D 2:05"
+        }
+    ],
+    "pending_doctor_points": [],
+    "safety_cap": {
+        "applied": false,
+        "score_before_cap": 92,
+        "reasons": [],
+        "reasons_de": []
+    },
+    "feedback_de": [
+        "[B] Die Lunge wurde nicht auskultiert!",
+        "[E] Temperatur verspätet angelegt bei 330 s (Ziel < 300 s)."
+    ],
+    "not_necessary_de": [],
+    "case_summary": "Simulated emergency on the normal ward: hypoglycaemia scenario (level 1). At the start: GCS 11, heart rate 104/min, blood pressure 118/76 mmHg, SpO2 97%, respiratory rate 14/min. Findings: airway clear, pulse clearly palpable, capillary refill normal, temperature 36.8°C, blood sugar 32 mg/dL. Treatment: glucose 20% 100ml IV (3:20). Blood sugar went from 32 to 96 mg/dL by 7:00. Decision at the end: keep on the ward.",
+    "case_summary_de": "Simulierter Notfall auf der Normalstation: Szenario Hypoglykämie (Stufe 1). Zu Beginn: GCS 11, Herzfrequenz 104/min, Blutdruck 118/76 mmHg, SpO2 97 %, Atemfrequenz 14/min. Befunde: Atemwege frei, Puls deutlich tastbar, Rekapillarisierung Normal, Temperatur 36,8°C, Blutzucker 32 mg/dL. Behandlung: Glukoselösung 20% 100ml i.v. (3:20). Blutzucker von 32 auf 96 mg/dL bis 7:00. Entscheidung am Ende: auf Station belassen.",
+    "timeline": {
+        "duration_s": 460,
+        "limits_s": [
+            120,
+            300,
+            360
+        ],
+        "moments": [
+            {
+                "t": 15,
+                "time": "0:15",
+                "code": "CHECK_AIRWAY",
+                "row": "A",
+                "kind": "check",
+                "label": "Airway checked",
+                "label_de": "Atemweg kontrolliert",
+                "short": "Airway",
+                "short_de": "Atemweg",
+                "details": "airway clear",
+                "details_de": "Atemwege frei",
+                "who": "trainee",
+                "comments": [],
+                "action": "Airway check (open/look/listen/feel)",
+                "verdict": "ok"
+            },
+            {
+                "t": 28,
+                "time": "0:28",
+                "code": "CHECK_BREATHING",
+                "row": "B",
+                "kind": "check",
+                "label": "Breathing checked",
+                "label_de": "Atmung geprüft",
+                "short": "Breathing",
+                "short_de": "Atmung",
+                "details": "",
+                "details_de": "",
+                "who": "trainee",
+                "comments": [],
+                "action": "Breathing assessment",
+                "verdict": "ok"
+            },
+            {
+                "t": 48,
+                "time": "0:48",
+                "code": "DELEGATE_NPC",
+                "row": "help",
+                "kind": "check",
+                "label": "Physician called",
+                "label_de": "Arzt gerufen",
+                "short": "Physician",
+                "short_de": "Arzt",
+                "details": "",
+                "details_de": "",
+                "who": "trainee",
+                "comments": [],
+                "action": "Physician contact",
+                "verdict": "ok",
+                "limit_s": 120
+            },
+            {
+                "t": 55,
+                "time": "0:55",
+                "code": "CHECK_PULSE",
+                "row": "C",
+                "kind": "check",
+                "label": "Pulse checked",
+                "label_de": "Puls getastet",
+                "short": "Pulse",
+                "short_de": "Puls",
+                "details": "Radialis: pulse clearly palpable",
+                "details_de": "Radialis: Puls deutlich tastbar",
+                "who": "trainee",
+                "comments": [],
+                "action": "Pulse check",
+                "verdict": "ok"
+            },
+            {
+                "t": 70,
+                "time": "1:10",
+                "code": "RECAP_TIME",
+                "row": "C",
+                "kind": "check",
+                "label": "Capillary refill checked",
+                "label_de": "Rekapillarisierungszeit geprüft",
+                "short": "ReCap",
+                "short_de": "ReCap",
+                "details": "Rechts: normal",
+                "details_de": "Rechts: Normal",
+                "who": "trainee",
+                "comments": [],
+                "action": "Capillary refill (ReCap)",
+                "verdict": "ok"
+            },
+            {
+                "t": 85,
+                "time": "1:25",
+                "code": "PULSE_OX_APPLY",
+                "row": "B",
+                "kind": "check",
+                "label": "Pulse oximeter applied",
+                "label_de": "Pulsoxymeter angelegt",
+                "short": "SpO2",
+                "short_de": "SpO2",
+                "details": "Anlage Rechts",
+                "details_de": "Anlage Rechts",
+                "who": "trainee",
+                "comments": [],
+                "action": "Monitoring: pulse oximetry",
+                "verdict": "ok",
+                "limit_s": 300
+            },
+            {
+                "t": 95,
+                "time": "1:35",
+                "code": "BP_CUFF_APPLY",
+                "row": "C",
+                "kind": "check",
+                "label": "Monitoring",
+                "label_de": "Monitoring",
+                "short": "Monitor",
+                "short_de": "Monitor",
+                "details": "blood pressure 1:35, 3-lead ECG 1:46",
+                "details_de": "Blutdruck 1:35, 3-Kanal-EKG 1:46",
+                "who": "trainee",
+                "comments": [],
+                "verdict": "ok",
+                "limit_s": 300,
+                "done": 2,
+                "total": 2,
+                "missing": [],
+                "missing_de": [],
+                "late": [],
+                "late_de": []
+            },
+            {
+                "t": 125,
+                "time": "2:05",
+                "code": "GCS_CHECK",
+                "row": "D",
+                "kind": "check",
+                "label": "GCS assessed",
+                "label_de": "GCS erhoben",
+                "short": "GCS 11",
+                "short_de": "GCS 11",
+                "details": "GCS 11",
+                "details_de": "GCS 11",
+                "who": "trainee",
+                "comments": [],
+                "action": "GCS / Neurological assessment",
+                "verdict": "ok",
+                "limit_s": 300
+            },
+            {
+                "t": 140,
+                "time": "2:20",
+                "code": "IV_ACCESS",
+                "row": "C",
+                "kind": "check",
+                "label": "IV access",
+                "label_de": "Venöser Zugang",
+                "short": "IV",
+                "short_de": "PVK",
+                "details": "Anlage links",
+                "details_de": "Anlage links",
+                "who": "delegated",
+                "comments": [],
+                "action": "Venous access (PVK)",
+                "verdict": "ok",
+                "limit_s": 300
+            },
+            {
+                "t": 175,
+                "time": "2:55",
+                "code": "BLOOD_SUGAR",
+                "row": "D",
+                "kind": "check",
+                "label": "Blood sugar",
+                "label_de": "Blutzucker",
+                "short": "BZ 32",
+                "short_de": "BZ 32",
+                "details": "32 -> 96 mg/dL",
+                "details_de": "32 -> 96 mg/dL",
+                "who": "trainee",
+                "comments": [],
+                "action": "Blood sugar measurement",
+                "verdict": "ok",
+                "note": "Required because of reduced consciousness (GCS < 15).",
+                "note_de": "Erforderlich wegen einer Bewusstseinsminderung (GCS < 15)."
+            },
+            {
+                "t": 200,
+                "time": "3:20",
+                "code": "INFUSION",
+                "row": "tx",
+                "kind": "tx",
+                "label": "Infusion given",
+                "label_de": "Infusion gegeben",
+                "short": "Glucose",
+                "short_de": "Glukose",
+                "details": "Glukoselösung 20%, 100ml",
+                "details_de": "Glukoselösung 20%, 100ml",
+                "who": "trainee",
+                "comments": [],
+                "action": "Infusion",
+                "verdict": "ok",
+                "limit_s": 360
+            },
+            {
+                "t": 252,
+                "time": "4:12",
+                "code": "UNDRESS_PATIENT",
+                "row": "E",
+                "kind": "check",
+                "label": "Patient undressed",
+                "label_de": "Patient entkleidet",
+                "short": "Undress",
+                "short_de": "Entkl.",
+                "details": "",
+                "details_de": "",
+                "who": "trainee",
+                "comments": [],
+                "action": "Undress patient for examination",
+                "verdict": "ok"
+            },
+            {
+                "t": 330,
+                "time": "5:30",
+                "code": "TEMPERATURE",
+                "row": "E",
+                "kind": "check",
+                "label": "Temperature measured",
+                "label_de": "Temperatur gemessen",
+                "short": "Temp.",
+                "short_de": "Temp.",
+                "details": "36,8°C",
+                "details_de": "36,8°C",
+                "who": "trainee",
+                "comments": [],
+                "action": "Monitoring: temperature",
+                "verdict": "late",
+                "limit_s": 300,
+                "note": "Target: < 300s.",
+                "note_de": "Ziel: < 300 s."
+            }
+        ],
+        "missed": [
+            {
+                "row": "B",
+                "label": "Lung auscultation",
+                "label_de": "Auskultation der Lunge"
+            }
+        ],
+        "blood_sugar": [
+            {
+                "t": 175,
+                "v": 32.0
+            },
+            {
+                "t": 420,
+                "v": 96.0
+            }
+        ]
+    }
+}
